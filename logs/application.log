@@ -1,0 +1,427 @@
+2026-12-02 20:15:57 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:15:57 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:15:57 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:17:18 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:17:18 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:17:18 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:23 | The Data Preprocessing Started......
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:26 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:34 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:35 | Target Column (y): Churn
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:41 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:62 | Transform Train Data Shape: (4930, 4698) | Transform Test Data Shape: (2113, 4698)
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:75 | Before Resample y_train: (4930,) | After Resample y_train: (7178,)
+2026-12-02 20:17:18 | INFO     | src.data_preprocessing:data_preprocessing:78 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:17:18 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:17:18 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7178, 4698)
+2026-12-02 20:17:18 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7178,)
+2026-12-02 20:17:18 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:17:18 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:17:29 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:17:29 | INFO     | src.model_building:model_build:28 | Training Time: 10.40 seconds
+2026-12-02 20:17:29 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:17:29 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:17:29 | INFO     | src.model_prediction:model_predict:8 | Model Prediction Completed Successfully....
+2026-12-02 20:17:29 | INFO     | src.model_evaluation:model_evaluate:6 | Model Evaluation Process Started.....
+2026-12-02 20:17:29 | INFO     | src.model_evaluation:model_evaluate:9 | Classification report :
+              precision    recall  f1-score   support
+
+          No       0.86      0.86      0.86      1585
+         Yes       0.58      0.59      0.58       528
+
+    accuracy                           0.79      2113
+   macro avg       0.72      0.72      0.72      2113
+weighted avg       0.79      0.79      0.79      2113
+
+2026-12-02 20:17:29 | INFO     | src.model_evaluation:model_evaluate:10 | Model Evaluation Completed Successfully....
+2026-12-02 20:25:44 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:25:44 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:25:44 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:25:44 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:25:44 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:25:44 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:25:44 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:25:44 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:25:44 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:25:45 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:25:45 | INFO     | src.model_building:model_build:28 | Training Time: 0.87 seconds
+2026-12-02 20:25:45 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:25:45 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:25:45 | INFO     | src.model_prediction:model_predict:8 | Model Prediction Completed Successfully....
+2026-12-02 20:25:45 | INFO     | src.model_evaluation:model_evaluate:6 | Model Evaluation Process Started.....
+2026-12-02 20:25:45 | INFO     | src.model_evaluation:model_evaluate:9 | Classification report :
+              precision    recall  f1-score   support
+
+          No       0.85      0.85      0.85      1552
+         Yes       0.59      0.58      0.59       561
+
+    accuracy                           0.78      2113
+   macro avg       0.72      0.72      0.72      2113
+weighted avg       0.78      0.78      0.78      2113
+
+2026-12-02 20:25:45 | INFO     | src.model_evaluation:model_evaluate:10 | Model Evaluation Completed Successfully....
+2026-12-02 20:30:44 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:30:44 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:30:44 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:30:44 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:30:44 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:30:44 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:30:44 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:30:44 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:30:44 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:30:45 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:30:45 | INFO     | src.model_building:model_build:28 | Training Time: 0.82 seconds
+2026-12-02 20:30:45 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:30:45 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:30:45 | INFO     | src.model_prediction:model_predict:8 | Model Prediction Completed Successfully....
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:7 | Model Evaluation Process Started.....
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:10 | Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.85      0.85      0.85      1552
+         Yes       0.58      0.58      0.58       561
+
+    accuracy                           0.78      2113
+   macro avg       0.72      0.72      0.72      2113
+weighted avg       0.78      0.78      0.78      2113
+
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:14 | Confusion Matrix:
+[[1319  233]
+ [ 233  328]]
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:28 | Accuracy: 0.7795
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:29 | Precision: 0.5847
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:30 | Recall: 0.5847
+2026-12-02 20:30:45 | INFO     | src.model_evaluation:model_evaluate:31 | F1 Score: 0.5847
+2026-12-02 20:30:45 | ERROR    | src.model_evaluation:model_evaluate:46 | Error in model_evaluation: cannot access local variable 'auc' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Mlops_Telecom_CustomerChurnPredictionModel\main.py", line 27, in <module>
+    main()
+  File "C:\Mlops_Telecom_CustomerChurnPredictionModel\main.py", line 23, in main
+    score = model_evaluate(y_test,y_pred)
+> File "C:\Mlops_Telecom_CustomerChurnPredictionModel\src\model_evaluation.py", line 41, in model_evaluate
+    logger.info(f"ROC-AUC Score: {auc:.4f}")
+UnboundLocalError: cannot access local variable 'auc' where it is not associated with a value
+2026-12-02 20:32:23 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:32:23 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:32:23 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:32:23 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:32:23 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:32:23 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:32:23 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:32:23 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:32:23 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:32:24 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:32:24 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:32:24 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:32:24 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:32:24 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:32:24 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:32:25 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:32:25 | INFO     | src.model_building:model_build:28 | Training Time: 1.30 seconds
+2026-12-02 20:32:25 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:32:25 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:32:25 | INFO     | src.model_prediction:model_predict:8 | Model Prediction Completed Successfully....
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:7 | Model Evaluation Process Started.....
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:10 | Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.85      0.85      0.85      1552
+         Yes       0.58      0.58      0.58       561
+
+    accuracy                           0.77      2113
+   macro avg       0.71      0.71      0.71      2113
+weighted avg       0.78      0.77      0.77      2113
+
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:14 | Confusion Matrix:
+[[1312  240]
+ [ 236  325]]
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:28 | Accuracy: 0.7747
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:29 | Precision: 0.5752
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:30 | Recall: 0.5793
+2026-12-02 20:32:25 | INFO     | src.model_evaluation:model_evaluate:31 | F1 Score: 0.5773
+2026-12-02 20:32:25 | ERROR    | src.model_evaluation:model_evaluate:46 | Error in model_evaluation: cannot access local variable 'auc' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Mlops_Telecom_CustomerChurnPredictionModel\main.py", line 27, in <module>
+    main()
+  File "C:\Mlops_Telecom_CustomerChurnPredictionModel\main.py", line 23, in main
+    score = model_evaluate(y_test,y_pred,y_prob=None)
+> File "C:\Mlops_Telecom_CustomerChurnPredictionModel\src\model_evaluation.py", line 41, in model_evaluate
+    logger.info(f"ROC-AUC Score: {auc:.4f}")
+UnboundLocalError: cannot access local variable 'auc' where it is not associated with a value
+2026-12-02 20:33:34 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:33:34 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:33:34 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:33:34 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:33:34 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:33:34 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:33:34 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:33:34 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:33:34 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:33:35 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:33:35 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:33:35 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:33:35 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:33:35 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:33:35 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:33:36 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:33:36 | INFO     | src.model_building:model_build:28 | Training Time: 1.00 seconds
+2026-12-02 20:33:36 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:33:36 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:33:36 | INFO     | src.model_prediction:model_predict:8 | Model Prediction Completed Successfully....
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:18 | Model Evaluation Process Started.....
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:22 | Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.85      0.85      0.85      1552
+         Yes       0.58      0.58      0.58       561
+
+    accuracy                           0.78      2113
+   macro avg       0.71      0.71      0.71      2113
+weighted avg       0.78      0.78      0.78      2113
+
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:26 | Confusion Matrix:
+[[1318  234]
+ [ 237  324]]
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:34 | Accuracy: 0.7771
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:35 | Precision: 0.5806
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:36 | Recall: 0.5775
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:37 | F1 Score: 0.5791
+2026-12-02 20:33:36 | WARNING  | src.model_evaluation:model_evaluate:44 | ROC-AUC skipped because predicted probabilities were not provided.
+2026-12-02 20:33:36 | INFO     | src.model_evaluation:model_evaluate:48 | Model Evaluation Completed Successfully....
+2026-12-02 20:36:27 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:36:27 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:36:27 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:36:27 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:36:27 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:36:27 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:36:27 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:36:27 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:36:27 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:36:28 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:36:28 | INFO     | src.model_building:model_build:28 | Training Time: 0.81 seconds
+2026-12-02 20:36:28 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:36:28 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:36:28 | INFO     | src.model_prediction:model_predict:17 | Model Prediction Completed Successfully....
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:18 | Model Evaluation Process Started.....
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:22 | Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.84      0.85      0.85      1552
+         Yes       0.57      0.57      0.57       561
+
+    accuracy                           0.77      2113
+   macro avg       0.71      0.71      0.71      2113
+weighted avg       0.77      0.77      0.77      2113
+
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:26 | Confusion Matrix:
+[[1316  236]
+ [ 243  318]]
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:34 | Accuracy: 0.7733
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:35 | Precision: 0.5740
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:36 | Recall: 0.5668
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:37 | F1 Score: 0.5704
+2026-12-02 20:36:28 | WARNING  | src.model_evaluation:model_evaluate:44 | ROC-AUC skipped because predicted probabilities were not provided.
+2026-12-02 20:36:28 | INFO     | src.model_evaluation:model_evaluate:48 | Model Evaluation Completed Successfully....
+2026-12-02 20:37:27 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:37:27 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:37:27 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:37:27 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:37:27 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:37:27 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:37:27 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:37:27 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:37:28 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:37:28 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:37:28 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:37:28 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:37:28 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:37:28 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:37:28 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:37:29 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:37:29 | INFO     | src.model_building:model_build:28 | Training Time: 0.81 seconds
+2026-12-02 20:37:29 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:37:29 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:37:29 | INFO     | src.model_prediction:model_predict:17 | Model Prediction Completed Successfully....
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:18 | Model Evaluation Process Started.....
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:22 | Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.85      0.84      0.84      1552
+         Yes       0.57      0.58      0.57       561
+
+    accuracy                           0.77      2113
+   macro avg       0.71      0.71      0.71      2113
+weighted avg       0.77      0.77      0.77      2113
+
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:26 | Confusion Matrix:
+[[1306  246]
+ [ 237  324]]
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:34 | Accuracy: 0.7714
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:35 | Precision: 0.5684
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:36 | Recall: 0.5775
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:37 | F1 Score: 0.5729
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:42 | ROC-AUC Score: 0.8079
+2026-12-02 20:37:29 | INFO     | src.model_evaluation:model_evaluate:48 | Model Evaluation Completed Successfully....
+2026-12-02 20:44:07 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:44:07 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:44:07 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:44:07 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:45:01 | INFO     | src.data_ingestion:data_ingestion:5 | Data Ingestion Started
+2026-12-02 20:45:01 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed Successfully with (7043, 21)
+2026-12-02 20:45:01 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:25 | The Data Preprocessing Started......
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values : (7043, 21)
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:41 | Independent Columns (X): Index(['gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure',
+       'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity',
+       'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV',
+       'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod',
+       'MonthlyCharges', 'TotalCharges'],
+      dtype='str')
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:42 | Target Column (y): Churn
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:49 | Train Data Shape: (4930, 19) | Test Data Shape: (2113, 19)
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train Data Shape: (4930, 45) | Transform Test Data Shape: (2113, 45)
+2026-12-02 20:45:01 | INFO     | src.data_preprocessing:data_preprocessing:85 | The Data Preprocessing Completed Successfully .....
+2026-12-02 20:45:01 | INFO     | src.model_building:model_build:8 | Model Building Process Started
+2026-12-02 20:45:01 | INFO     | src.model_building:model_build:11 | X_train_resample Shape: (7244, 45)
+2026-12-02 20:45:01 | INFO     | src.model_building:model_build:12 | y_train_resample Shape: (7244,)
+2026-12-02 20:45:01 | INFO     | src.model_building:model_build:14 | Initializing Random Forest Classifier
+2026-12-02 20:45:01 | INFO     | src.model_building:model_build:17 | Training Random Forest Classifier
+2026-12-02 20:45:02 | INFO     | src.model_building:model_build:27 | Model Training Completed Successfully
+2026-12-02 20:45:02 | INFO     | src.model_building:model_build:28 | Training Time: 0.72 seconds
+2026-12-02 20:45:02 | INFO     | src.model_building:model_build:30 | Model Building Process Completed
+2026-12-02 20:45:02 | INFO     | src.model_prediction:model_predict:5 | Model Prediction Process Started.....
+2026-12-02 20:45:02 | INFO     | src.model_prediction:model_predict:17 | Model Prediction Completed Successfully....
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:18 | Model Evaluation Process Started.....
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:22 | Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.85      0.85      0.85      1552
+         Yes       0.58      0.58      0.58       561
+
+    accuracy                           0.78      2113
+   macro avg       0.71      0.71      0.71      2113
+weighted avg       0.78      0.78      0.78      2113
+
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:26 | Confusion Matrix:
+[[1317  235]
+ [ 235  326]]
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:34 | Accuracy: 0.7776
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:35 | Precision: 0.5811
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:36 | Recall: 0.5811
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:37 | F1 Score: 0.5811
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:42 | ROC-AUC Score: 0.8112
+2026-12-02 20:45:02 | INFO     | src.model_evaluation:model_evaluate:48 | Model Evaluation Completed Successfully....
